@@ -1,0 +1,8 @@
+streamlit
+python-nmap
+scapy
+zxcvbn
+openai
+requests
+matplotlib
+plotly
